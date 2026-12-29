@@ -368,6 +368,10 @@ def export_md():
     return PlainTextResponse(content=db.export_markdown(), headers={"Content-Disposition": 'attachment; filename="sankalpos-handbook.md"'})
 
 
+
+from indic_api import router as indic_router
+app.include_router(indic_router)
+
 if STATIC_DIR.is_dir():
     app.mount("/", StaticFiles(directory=str(STATIC_DIR), html=True), name="static")
 
