@@ -1,0 +1,5 @@
+sarvamai
+fastapi
+uvicorn
+pydantic
+python-multipart
